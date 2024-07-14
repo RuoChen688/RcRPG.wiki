@@ -1,1 +1,1 @@
-Welcome to the RcRPG-PNX wiki!
+Welcome to the RcRPG wiki!
